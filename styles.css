@@ -1,0 +1,341 @@
+/* Variables de color */
+:root {
+    --amarillo-ldtech: #FFCC00;
+    --amarillo-hover: #E6B800;
+    --negro-fondo: #121212;
+    --gris-oscuro: #1E1E1E;
+    --gris-claro: #333333;
+    --texto-blanco: #F5F5F5;
+    --texto-gris: #CCCCCC;
+}
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--negro-fondo);
+    color: var(--texto-blanco);
+    line-height: 1.6;
+}
+
+/* Navegación */
+header {
+    background-color: var(--gris-oscuro);
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--amarillo-ldtech);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--texto-blanco);
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--amarillo-ldtech);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+nav a {
+    color: var(--texto-blanco);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--amarillo-ldtech);
+}
+
+.btn-contacto {
+    background-color: var(--amarillo-ldtech);
+    color: var(--negro-fondo);
+    padding: 0.5rem 1.5rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-contacto:hover {
+    background-color: var(--amarillo-hover);
+}
+
+/* Sección Hero (Principal) */
+.hero {
+    text-align: center;
+    padding: 6rem 5%;
+    background: linear-gradient(rgba(18, 18, 18, 0.9), rgba(18, 18, 18, 0.9)), url('487051279_4099289427015454_536427055770931090_n.jpg') center/cover;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero h1 span {
+    color: var(--amarillo-ldtech);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: var(--texto-gris);
+    max-width: 600px;
+    margin: 0 auto 2rem auto;
+}
+
+/* Página Nosotros */
+.page-hero {
+    padding: 5.5rem 5%;
+    text-align: center;
+    background: linear-gradient(135deg, #1E1E1E, #121212);
+    border-bottom: 1px solid var(--gris-claro);
+}
+
+.eyebrow {
+    color: var(--amarillo-ldtech);
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 0.12em;
+}
+
+.page-hero h1 {
+    max-width: 720px;
+    margin: 0.5rem auto 1rem;
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    line-height: 1.1;
+}
+
+.page-hero h1 span {
+    color: var(--amarillo-ldtech);
+}
+
+.page-hero > p:last-child {
+    max-width: 620px;
+    margin: auto;
+    color: var(--texto-gris);
+}
+
+.nosotros-content {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4rem;
+    max-width: 1100px;
+    margin: auto;
+    padding: 5rem 5%;
+}
+
+.nosotros-content h2 {
+    margin-bottom: 1.25rem;
+    color: var(--amarillo-ldtech);
+    font-size: 2.2rem;
+}
+
+.nosotros-content article p {
+    margin-bottom: 1rem;
+    color: var(--texto-gris);
+}
+
+.valores {
+    display: grid;
+    gap: 1rem;
+}
+
+.valor {
+    display: flex;
+    gap: 1rem;
+    padding: 1.1rem;
+    background: var(--gris-oscuro);
+    border: 1px solid var(--gris-claro);
+    border-radius: 8px;
+}
+
+.valor > span {
+    display: grid;
+    place-items: center;
+    flex: 0 0 26px;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--amarillo-ldtech);
+    color: var(--negro-fondo);
+    font-weight: bold;
+}
+
+.valor h3 {
+    margin-bottom: 0.2rem;
+}
+
+.valor p {
+    color: var(--texto-gris);
+    font-size: 0.92rem;
+}
+
+/* Banner de Advertencia Importante */
+.warning-banner {
+    background-color: var(--amarillo-ldtech);
+    color: var(--negro-fondo);
+    text-align: center;
+    padding: 1rem 5%;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-top: 2px dashed var(--negro-fondo);
+    border-bottom: 2px dashed var(--negro-fondo);
+}
+
+/* Servicios */
+.servicios {
+    padding: 5rem 5%;
+    text-align: center;
+}
+
+.servicios h2 {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: var(--amarillo-ldtech);
+}
+
+.grid-servicios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background-color: var(--gris-oscuro);
+    padding: 2rem;
+    border-radius: 10px;
+    border: 1px solid var(--gris-claro);
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--amarillo-ldtech);
+}
+
+.card-icon {
+    font-size: 3rem;
+    color: var(--amarillo-ldtech);
+    margin-bottom: 1rem;
+}
+
+.card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.card p {
+    color: var(--texto-gris);
+}
+
+/* Pie de página */
+footer {
+    background-color: var(--gris-oscuro);
+    text-align: center;
+    padding: 2rem 5%;
+    border-top: 1px solid var(--gris-claro);
+    color: var(--texto-gris);
+}
+
+/* Botón flotante de WhatsApp */
+.whatsapp-float {
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    z-index: 9999;
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background-color: #25D366;
+    color: #FFFFFF;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.35);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.whatsapp-float:hover {
+    background-color: #1EBE5A;
+    transform: scale(1.08);
+}
+
+.whatsapp-float svg {
+    width: 27px;
+    height: 27px;
+    fill: currentColor;
+}
+
+.whatsapp-tooltip {
+    position: absolute;
+    right: 72px;
+    padding: 0.45rem 0.7rem;
+    border-radius: 4px;
+    background: var(--gris-oscuro);
+    color: var(--texto-blanco);
+    font-size: 0.85rem;
+    font-weight: bold;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateX(6px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.whatsapp-float:hover .whatsapp-tooltip,
+.whatsapp-float:focus-visible .whatsapp-tooltip {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    nav ul {
+        display: none; /* En un proyecto real aquí iría un menú hamburguesa */
+    }
+    .hero h1 {
+        font-size: 2rem;
+    }
+    .warning-banner {
+        font-size: 0.9rem;
+    }
+
+    .nosotros-content {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        padding: 3.5rem 5%;
+    }
+
+    .whatsapp-float {
+        position: fixed;
+        display: grid;
+        visibility: visible;
+        opacity: 1;
+        right: max(1rem, env(safe-area-inset-right));
+        bottom: max(1rem, env(safe-area-inset-bottom));
+        width: 46px;
+        height: 46px;
+        z-index: 9999;
+    }
+
+    .whatsapp-tooltip {
+        display: none;
+    }
+}
